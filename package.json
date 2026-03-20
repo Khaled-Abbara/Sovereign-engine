@@ -1,0 +1,20 @@
+{
+  "name": "sovereign-engine",
+  "version": "1.0.0",
+  "description": "An engine",
+  "homepage": "https://github.com/Khaled-Abbara/Sovereign-engine#readme",
+  "bugs": {
+    "url": "https://github.com/Khaled-Abbara/Sovereign-engine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khaled-Abbara/Sovereign-engine.git"
+  },
+  "license": "ISC",
+  "author": "Khaled Abbara",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
